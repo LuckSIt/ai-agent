@@ -1,0 +1,23 @@
+# Игнорируем файлы с секретами
+.env
+
+# Игнорируем бинарные файлы
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Игнорируем скриншоты
+screenshot-*.png
+
+# Игнорируем данные браузера
+browser-data/
+.ai-agent-browser/
+
+# IDE
+.vscode/
+.idea/
+
+# Go
+*.test
+*.out
